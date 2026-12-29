@@ -17,3 +17,4 @@ This is my first GitHub practical project!
 
 I am learning Git and GitHub.
 
+I am now learning Git Pull!
